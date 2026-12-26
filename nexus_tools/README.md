@@ -3,8 +3,14 @@
 Status: **TESTED** (MUST-55), not ADOPTED. Canonical repository for NEXUS code
 is still an open ID01 decision (proposal E1); this location is provisional.
 
-Governance: `00_NEXUS_MANIFEST__CURRENT__2026-09-28`,
-`00_NEXUS_BASELINE_INSTRUCTIONS__CURRENT__2026-09-28` (Drive, `_developement/LLM-LOCAL-SSOT/`).
+Governance (Drive, `_developement/LLM-LOCAL-SSOT/`):
+- Manifest: `00_NEXUS_MANIFEST__CURRENT__2026-09-28`
+- Baseline: `00_NEXUS_BASELINE_INSTRUCTIONS__CURRENT__2026-11-27_r3` (status CURRENT / ADOPTED,
+  ID01 2026-11-27). It supersedes the file `…CURRENT__2026-09-28.md` (now SUPERSEDED).
+  Open item in r3: §18 / MUST-142 still name `…CURRENT__2026-09-28` as canonical file name
+  (mirrors to be updated per MUST-134).
+
+True runs: `RUN_TR-20261207-001/002.md` in `LLM-LOCAL-SSOT/WORK/` (peer review: ID03, pending).
 
 | Module | Purpose | Writes |
 |---|---|---|
